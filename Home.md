@@ -28,8 +28,6 @@
 
 [Validation Rules](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/38_validation_rule.mediawiki)
 
-[Command Line Importer](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/39_commandline.mediawiki)
-
 [Team for Capella](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/310_teamforcapella.mediawiki)
 
 
