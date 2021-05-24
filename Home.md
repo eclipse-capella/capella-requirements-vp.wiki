@@ -8,7 +8,7 @@
 
 ### Installation
 
-[Installation and Uninstallation] (https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_installation/2_installation.mediawiki)
+[Installation and Uninstallation](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_installation/2_installation.mediawiki)
 
 
 ### Documentation
