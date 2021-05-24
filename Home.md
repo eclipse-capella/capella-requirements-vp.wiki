@@ -6,6 +6,11 @@
 
 [Introduction](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/1_gettingstarted/1_gettingstarted.mediawiki)
 
+### Installation
+
+[Installation and Uninstallation] (https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_installation/2_installation.mediawiki)
+
+
 ### Documentation
 
 [ReqIF Export](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/31_reqifexport.mediawiki)
