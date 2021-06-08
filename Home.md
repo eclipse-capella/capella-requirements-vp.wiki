@@ -4,14 +4,23 @@
 
 ### Getting Started
 
-[Introduction](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/1_gettingstarted/1_gettingstarted.mediawiki)
+[Introduction](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/1_gettingstarted.mediawiki)
 
 ### Installation
 
 [Installation and Uninstallation](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_installation/2_installation.mediawiki)
 
+### Limitations / Known Issues
 
-### Documentation
+[What's new](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/1_releasenotes/Whatsnew.mediawiki)
+
+[Known Issues](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/1_releasenotes/Knownissues.mediawiki)
+
+[Limitations](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/1_releasenotes/Limitations.mediawiki)
+
+[Team for Capella](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/1_releasenotes/TeamForCapella.mediawiki)
+
+### User Manual
 
 [ReqIF Export](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/31_reqifexport.mediawiki)
 
@@ -35,19 +44,10 @@
 
 [Team for Capella](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/3_userguide/310_teamforcapella.mediawiki)
 
-
-### Limitations / Known Issues
-
-[Limitations](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/4_knownissues/4.1_limitations.mediawiki)
-
-[Known Issues](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/4_knownissues/4.2_knownissues.mediawiki)
-
-[Team for Capella](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/4_knownissues/4.3_team4capella.mediawiki)
-
 ### Programmer's Guide
 
-[Architecture Overview](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_programmerguide/21_architectureoverview.mediawiki)
+[Architecture Overview](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/4_programmerguide/21_architectureoverview.mediawiki)
 
-[Meta-models](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_programmerguide/22_metamodels.mediawiki)
+[Meta-models](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/4_programmerguide/22_metamodels.mediawiki)
 
-[Extension Points](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/2_programmerguide/23_extensionpoints.mediawiki)
+[Extension Points](https://github.com/eclipse/capella-requirements-vp/blob/master/plugins/org.polarsys.capella.vp.requirements.doc/html/4_programmerguide/23_extensionpoints.mediawiki)
